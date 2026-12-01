@@ -56,10 +56,8 @@ Same template as the proposal. Update every section:
 | 2. Problem definition | Add the real sample rate and the three metronome speeds. |
 | 3. Methods | **Must** include a picture of key code (e.g. `moving_average` and `count_steps` in `step_counter.py`) and explain it. Mention how the threshold is set from the practice walk. Upload the code. |
 | 4. Results | **Must** include figures and explain them: `error_vs_window.png`, `example_trace.png`, `spectra.png`. Say where the measurements match the predicted gain and where they don't. |
-| 5. Discussion | Was the prediction right? What surprised you? What's next: Nam's IIR comparison, more trials, other phone positions. |
-| 6. People | Update what each person has actually done so far. |
-
-**Nam's part:** Nam should run the same recordings through a first-order IIR smoother, `y[n] = a·y[n−1] + (1−a)·x[n]`, so the report has his comparison too. He can reuse `load_phyphox` and the data files.
+| 5. Discussion | Was the prediction right? What surprised you? What's next: an IIR smoother comparison, more trials, other phone positions. |
+| 6. People | Individual project: list what you've done so far. |
 
 ## 4. Thing to watch
 
